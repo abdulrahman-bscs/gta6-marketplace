@@ -1,0 +1,595 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Vice City Hoodie",
+      "category": "Outfit",
+      "brand": "Rockstar Wear",
+      "price": 1200,
+      "color": "Black",
+      "platform": "PC",
+      "stock": 25,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 2,
+      "name": "Neon Street Sneakers",
+      "category": "Outfit",
+      "brand": "Vice Style",
+      "price": 900,
+      "color": "White",
+      "platform": "PS5",
+      "stock": 18,
+      "img": "https://thumbs.dreamstime.com/b/glowing-sneakers-percent-sale-sign-night-city-street-mystical-fog-background-futuristic-fashion-discounts-black-friday-417461559.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Tactical Vest",
+      "category": "Gear",
+      "brand": "Urban Drift",
+      "price": 1500,
+      "color": "Green",
+      "platform": "Xbox",
+      "stock": 14,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0u8oFcbr0-_DXJQPfqGDiASFjbHE7q8kuw&s"
+    },
+    {
+      "id": 4,
+      "name": "Combat Gloves",
+      "category": "Gear",
+      "brand": "Rockstar Wear",
+      "price": 700,
+      "color": "Black",
+      "platform": "PC",
+      "stock": 40,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 5,
+      "name": "Armor Plate",
+      "category": "Gear",
+      "brand": "Street Armor",
+      "price": 1100,
+      "color": "Gray",
+      "platform": "PS5",
+      "stock": 30,
+      "img": "https://www.narescue.com/media/catalog/product/cache/6c9c2a8706ce872329c582c5a62c8bc4/7/0/70-0357_a.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Street Cap",
+      "category": "Accessory",
+      "brand": "Vice Style",
+      "price": 500,
+      "color": "Red",
+      "platform": "Xbox",
+      "stock": 35,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 7,
+      "name": "Vice City Jacket",
+      "category": "Outfit",
+      "brand": "Rockstar Wear",
+      "price": 1800,
+      "color": "Blue",
+      "platform": "PC",
+      "stock": 12,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 8,
+      "name": "Night Vision Glasses",
+      "category": "Accessory",
+      "brand": "Urban Drift",
+      "price": 1300,
+      "color": "Black",
+      "platform": "PS5",
+      "stock": 20,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 9,
+      "name": "Desert Boots",
+      "category": "Outfit",
+      "brand": "Vice Style",
+      "price": 950,
+      "color": "Brown",
+      "platform": "Xbox",
+      "stock": 22,
+      "img": "https://thumbs.dreamstime.com/b/glowing-sneakers-percent-sale-sign-night-city-street-mystical-fog-background-futuristic-fashion-discounts-black-friday-417461559.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Heist Backpack",
+      "category": "Gear",
+      "brand": "Street Armor",
+      "price": 1400,
+      "color": "Black",
+      "platform": "PC",
+      "stock": 16,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 11,
+      "name": "Stealth Hoodie",
+      "category": "Outfit",
+      "brand": "Rockstar Wear",
+      "price": 1250,
+      "color": "Black",
+      "platform": "PS5",
+      "stock": 28,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 12,
+      "name": "Racing Gloves",
+      "category": "Accessory",
+      "brand": "Vice Style",
+      "price": 650,
+      "color": "Yellow",
+      "platform": "Xbox",
+      "stock": 32,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0u8oFcbr0-_DXJQPfqGDiASFjbHE7q8kuw&s"
+    },
+    {
+      "id": 13,
+      "name": "Combat Pants",
+      "category": "Outfit",
+      "brand": "Urban Drift",
+      "price": 1150,
+      "color": "Green",
+      "platform": "PC",
+      "stock": 19,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0u8oFcbr0-_DXJQPfqGDiASFjbHE7q8kuw&s"
+    },
+    {
+      "id": 14,
+      "name": "Neon Mask",
+      "category": "Accessory",
+      "brand": "Vice Style",
+      "price": 800,
+      "color": "Pink",
+      "platform": "PS5",
+      "stock": 21,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 15,
+      "name": "Street Chain",
+      "category": "Accessory",
+      "brand": "Urban Drift",
+      "price": 550,
+      "color": "Silver",
+      "platform": "Xbox",
+      "stock": 26,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 16,
+      "name": "Vice City T-Shirt",
+      "category": "Outfit",
+      "brand": "Rockstar Wear",
+      "price": 600,
+      "color": "White",
+      "platform": "PC",
+      "stock": 45,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 17,
+      "name": "Urban Sneakers",
+      "category": "Outfit",
+      "brand": "Urban Drift",
+      "price": 980,
+      "color": "Black",
+      "platform": "PS5",
+      "stock": 17,
+      "img": "https://thumbs.dreamstime.com/b/glowing-sneakers-percent-sale-sign-night-city-street-mystical-fog-background-futuristic-fashion-discounts-black-friday-417461559.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Police Scanner",
+      "category": "Gear",
+      "brand": "Street Armor",
+      "price": 1700,
+      "color": "Gray",
+      "platform": "Xbox",
+      "stock": 10,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0u8oFcbr0-_DXJQPfqGDiASFjbHE7q8kuw&s"
+    },
+    {
+      "id": 19,
+      "name": "Tactical Belt",
+      "category": "Gear",
+      "brand": "Rockstar Wear",
+      "price": 750,
+      "color": "Brown",
+      "platform": "PC",
+      "stock": 33,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 20,
+      "name": "Vice Glasses",
+      "category": "Accessory",
+      "brand": "Vice Style",
+      "price": 450,
+      "color": "Black",
+      "platform": "PS5",
+      "stock": 38,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 21,
+      "name": "Street Hoodie",
+      "category": "Outfit",
+      "brand": "Urban Drift",
+      "price": 1350,
+      "color": "Gray",
+      "platform": "Xbox",
+      "stock": 24,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 22,
+      "name": "Cargo Pants",
+      "category": "Outfit",
+      "brand": "Street Armor",
+      "price": 1050,
+      "color": "Khaki",
+      "platform": "PC",
+      "stock": 29,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0u8oFcbr0-_DXJQPfqGDiASFjbHE7q8kuw&s"
+    },
+    {
+      "id": 23,
+      "name": "Headphones",
+      "category": "Accessory",
+      "brand": "Vice Style",
+      "price": 900,
+      "color": "Blue",
+      "platform": "PS5",
+      "stock": 20,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 24,
+      "name": "Mission Bag",
+      "category": "Gear",
+      "brand": "Rockstar Wear",
+      "price": 1450,
+      "color": "Black",
+      "platform": "Xbox",
+      "stock": 18,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 25,
+      "name": "Racing Jacket",
+      "category": "Outfit",
+      "brand": "Urban Drift",
+      "price": 2100,
+      "color": "Red",
+      "platform": "PC",
+      "stock": 11,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 26,
+      "name": "Military Cap",
+      "category": "Accessory",
+      "brand": "Street Armor",
+      "price": 520,
+      "color": "Green",
+      "platform": "PS5",
+      "stock": 36,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 27,
+      "name": "Combat Boots",
+      "category": "Outfit",
+      "brand": "Rockstar Wear",
+      "price": 1180,
+      "color": "Black",
+      "platform": "Xbox",
+      "stock": 14,
+      "img": "https://thumbs.dreamstime.com/b/glowing-sneakers-percent-sale-sign-night-city-street-mystical-fog-background-futuristic-fashion-discounts-black-friday-417461559.jpg"
+    },
+    {
+      "id": 28,
+      "name": "Street Watch",
+      "category": "Accessory",
+      "brand": "Vice Style",
+      "price": 680,
+      "color": "Silver",
+      "platform": "PC",
+      "stock": 30,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 29,
+      "name": "Utility Vest",
+      "category": "Gear",
+      "brand": "Urban Drift",
+      "price": 1550,
+      "color": "Gray",
+      "platform": "PS5",
+      "stock": 15,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0u8oFcbr0-_DXJQPfqGDiASFjbHE7q8kuw&s"
+    },
+    {
+      "id": 30,
+      "name": "Neon Hoodie",
+      "category": "Outfit",
+      "brand": "Vice Style",
+      "price": 1280,
+      "color": "Pink",
+      "platform": "Xbox",
+      "stock": 23,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 31,
+      "name": "Street Goggles",
+      "category": "Accessory",
+      "brand": "Rockstar Wear",
+      "price": 770,
+      "color": "Black",
+      "platform": "PC",
+      "stock": 27,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 32,
+      "name": "Cargo Backpack",
+      "category": "Gear",
+      "brand": "Street Armor",
+      "price": 1380,
+      "color": "Brown",
+      "platform": "PS5",
+      "stock": 18,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 33,
+      "name": "Vice Bracelet",
+      "category": "Accessory",
+      "brand": "Vice Style",
+      "price": 400,
+      "color": "Gold",
+      "platform": "Xbox",
+      "stock": 41,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 34,
+      "name": "Racing Pants",
+      "category": "Outfit",
+      "brand": "Urban Drift",
+      "price": 1120,
+      "color": "Blue",
+      "platform": "PC",
+      "stock": 22,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0u8oFcbr0-_DXJQPfqGDiASFjbHE7q8kuw&s"
+    },
+    {
+      "id": 35,
+      "name": "Mission Gloves",
+      "category": "Gear",
+      "brand": "Rockstar Wear",
+      "price": 690,
+      "color": "Black",
+      "platform": "PS5",
+      "stock": 31,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0u8oFcbr0-_DXJQPfqGDiASFjbHE7q8kuw&s"
+    },
+    {
+      "id": 36,
+      "name": "Vice Trousers",
+      "category": "Outfit",
+      "brand": "Vice Style",
+      "price": 980,
+      "color": "White",
+      "platform": "Xbox",
+      "stock": 19,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0u8oFcbr0-_DXJQPfqGDiASFjbHE7q8kuw&s"
+    },
+    {
+      "id": 37,
+      "name": "Battle Helmet",
+      "category": "Gear",
+      "brand": "Street Armor",
+      "price": 1900,
+      "color": "Gray",
+      "platform": "PC",
+      "stock": 13,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 38,
+      "name": "Neon Wristband",
+      "category": "Accessory",
+      "brand": "Urban Drift",
+      "price": 350,
+      "color": "Cyan",
+      "platform": "PS5",
+      "stock": 44,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 39,
+      "name": "Street Scarf",
+      "category": "Accessory",
+      "brand": "Rockstar Wear",
+      "price": 430,
+      "color": "Red",
+      "platform": "Xbox",
+      "stock": 39,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 40,
+      "name": "Vice Coat",
+      "category": "Outfit",
+      "brand": "Vice Style",
+      "price": 2200,
+      "color": "Black",
+      "platform": "PC",
+      "stock": 9,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 41,
+      "name": "Heist Boots",
+      "category": "Outfit",
+      "brand": "Street Armor",
+      "price": 1240,
+      "color": "Brown",
+      "platform": "PS5",
+      "stock": 16,
+      "img": "https://thumbs.dreamstime.com/b/glowing-sneakers-percent-sale-sign-night-city-street-mystical-fog-background-futuristic-fashion-discounts-black-friday-417461559.jpg"
+    },
+    {
+      "id": 42,
+      "name": "Street Helmet",
+      "category": "Gear",
+      "brand": "Urban Drift",
+      "price": 1750,
+      "color": "Black",
+      "platform": "Xbox",
+      "stock": 12,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 43,
+      "name": "Urban Shirt",
+      "category": "Outfit",
+      "brand": "Rockstar Wear",
+      "price": 820,
+      "color": "Blue",
+      "platform": "PC",
+      "stock": 34,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 44,
+      "name": "Vice Earbuds",
+      "category": "Accessory",
+      "brand": "Vice Style",
+      "price": 610,
+      "color": "White",
+      "platform": "PS5",
+      "stock": 28,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 45,
+      "name": "Tactical Bag",
+      "category": "Gear",
+      "brand": "Street Armor",
+      "price": 1490,
+      "color": "Green",
+      "platform": "Xbox",
+      "stock": 20,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 46,
+      "name": "Street Hoodie Pro",
+      "category": "Outfit",
+      "brand": "Urban Drift",
+      "price": 1430,
+      "color": "Purple",
+      "platform": "PC",
+      "stock": 14,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 47,
+      "name": "Vice Belt",
+      "category": "Accessory",
+      "brand": "Rockstar Wear",
+      "price": 480,
+      "color": "Black",
+      "platform": "PS5",
+      "stock": 37,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHof7JozQ8Rj2EiDygpUvYTsTDcchieRC8lQ&s"
+    },
+    {
+      "id": 48,
+      "name": "Combat Jersey",
+      "category": "Outfit",
+      "brand": "Street Armor",
+      "price": 990,
+      "color": "Green",
+      "platform": "Xbox",
+      "stock": 25,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    },
+    {
+      "id": 49,
+      "name": "Urban Goggles",
+      "category": "Accessory",
+      "brand": "Urban Drift",
+      "price": 720,
+      "color": "Gray",
+      "platform": "PC",
+      "stock": 24,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaclK4v6krCtLqgGZzUMmRJQnz-BcjQodhpw&s"
+    },
+    {
+      "id": 50,
+      "name": "Vice City Elite Jacket",
+      "category": "Outfit",
+      "brand": "Vice Style",
+      "price": 2500,
+      "color": "Black",
+      "platform": "PS5",
+      "stock": 8,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwUgMrMyzo4KNVbGkzp_MlBMQz6mPv8mdA&s"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Ali Khan",
+      "email": "ali@gmail.com",
+      "password": "123456",
+      "productIds": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Sara Ahmed",
+      "email": "sara@gmail.com",
+      "password": "123456",
+      "productIds": []
+    },
+    {
+      "id": 3,
+      "name": "Usman Ali",
+      "email": "usman@gmail.com",
+      "password": "123456",
+      "productIds": []
+    },
+    {
+      "id": 4,
+      "name": "Ayesha Noor",
+      "email": "ayesha@gmail.com",
+      "password": "123456",
+      "productIds": []
+    },
+    {
+      "id": 5,
+      "name": "Bilal Khan",
+      "email": "bilal@gmail.com",
+      "password": "123456",
+      "productIds": []
+    }
+  ]
+}

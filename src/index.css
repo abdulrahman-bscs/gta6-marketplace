@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "pricedown";
+  src: url("./pricedown.otf");
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: "pricedown";
+}
+
+html,
+body,
+#root {
+  background: black;
+  overflow-x: hidden;
+}
+
+
+/* ===== GTA NAV THEME ===== */
+.gta-nav {
+  background: linear-gradient(90deg, rgba(0,0,0,0.80), rgba(0,0,0,0.35));
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(10px);
+}
+
+.gta-dot {
+  background: radial-gradient(circle at 30% 30%, #00FFD1, #FF2BD6);
+  box-shadow: 0 0 18px rgba(0, 255, 209, 0.45);
+}
+
+.gta-login-btn {
+  background: linear-gradient(90deg, #00FFD1, #FF2BD6) !important;
+  color: #000 !important;
+  font-weight: 900 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  border-radius: 14px !important;
+  box-shadow: 0 10px 30px rgba(255, 43, 214, 0.25) !important;
+  font-size: 25px !important;
+
+}
+
+
+/*Sab pages kay ander jo hum nay greadient coloer use kyah hian wo is ki madad say ky hain hum nay hian */
+
+.aboutfile-bg {
+  background:
+    radial-gradient(circle at 20% 10%, rgba(255,105,180,0.22), transparent 45%),
+    radial-gradient(circle at 80% 30%, rgba(34,211,238,0.18), transparent 40%),
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("https://images.alphacoders.com/134/1342061.jpeg") center/cover no-repeat;
+}
+
+
+/*  mobile background */
+@media (max-width: 600px) {
+  .aboutfile-bg {
+    background:
+      radial-gradient(circle at 50% 0%, rgba(255,105,180,0.28), transparent 55%),
+      radial-gradient(circle at 50% 100%, rgba(34,211,238,0.22), transparent 55%),
+      linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+      url("https://images.alphacoders.com/134/1342061.jpeg") center/cover no-repeat;
+  }
+}
+
+
+
+
+
+
+
+
+
+/*Font classses add up karnay wala ho main yaha per*/
+/* Simple readable font for normal text */
+.font-simple {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* GTA font only for logo/title (aapke paas pricedown already hai) */
+.font-gta {
+  font-family: "pricedown", system-ui, sans-serif;
+  letter-spacing: 2px;
+}
+
+
+
+/* ===== ISLAMIC PRAYER PAGE BACKGROUND ===== */
+
+
+
+
+/*now we will have to make our login button and the register button more attreactive okay so we are using tho sokay  like now the buttonw is smooth and glow naturalary that makes it mroe professiaon...*/
+
+/* GTA Button Animation */
+
+.gta-login-btn {
+  position: relative;
+  overflow: hidden;
+  border-radius: 9999px;
+  background: linear-gradient(
+    90deg,
+    #22d3ee,
+    #ec4899
+  );
+
+  transition: all 0.25s ease;
+  transform: scale(1);
+
+  box-shadow:
+    0 0 15px rgba(236, 72, 153, 0.35),
+    0 0 25px rgba(34, 211, 238, 0.25);
+}
+
+/* Hover Effect */
+.gta-login-btn:hover {
+  transform: scale(1.03);
+
+  box-shadow:
+    0 0 20px rgba(236, 72, 153, 0.55),
+    0 0 35px rgba(34, 211, 238, 0.45);
+
+  filter: brightness(1.08);
+}
+
+/* Click Animation */
+.gta-login-btn:active {
+  transform: scale(0.96);
+
+  box-shadow:
+    0 0 30px rgba(236, 72, 153, 0.8),
+    0 0 45px rgba(34, 211, 238, 0.7);
+
+  filter: brightness(1.2);
+}
+
+/* Shine Animation */
+.gta-login-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 80%;
+  height: 100%;
+
+  background: rgba(255, 255, 255, 0.22);
+
+  transform: skewX(-25deg);
+
+  transition: 0.7s;
+}
+
+.gta-login-btn:hover::before {
+  left: 130%;
+}
